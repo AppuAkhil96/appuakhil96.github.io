@@ -1,11 +1,14 @@
 const extraProjects = [
   {
-    title: "Twitter Sentiment & Topic Analysis",
-    year: "MSc Project",
-    image: "assets/twitter-sentiment-preview.svg",
+    title: "Supermarket Sales Dashboard",
+    year: "Power BI Project",
+    image: "assets/supermarket-dashboard-live.png",
     summary:
-      "Built an NLP pipeline on 50,000 plus political tweets using TF-IDF, LDA topic modelling, and classifier benchmarking, with Random Forest reaching 98.9 percent accuracy.",
-    stack: ["Python", "NLP", "Scikit-learn"]
+      "Built an end-to-end sales analytics project using Python for preparation and Power BI for dashboarding, with KPI cards, revenue trends, regional comparisons, and interactive filters.",
+    stack: ["Power BI", "Python", "Dashboarding"],
+    links: [
+      { label: "GitHub Repo", href: "https://github.com/AppuAkhil96/supermarket-sales-dashboard" }
+    ]
   },
   {
     title: "E-commerce Recommendation App",
@@ -14,6 +17,14 @@ const extraProjects = [
     summary:
       "Designed a hybrid recommendation engine combining collaborative filtering with TF-IDF content-based logic in a Streamlit app for non-technical users.",
     stack: ["Python", "Streamlit", "Recommendation Systems"]
+  },
+  {
+    title: "Twitter Sentiment & Topic Analysis",
+    year: "MSc Project",
+    image: "assets/twitter-sentiment-preview.svg",
+    summary:
+      "Built an NLP pipeline on 50,000 plus political tweets using TF-IDF, LDA topic modelling, and classifier benchmarking, with Random Forest reaching 98.9 percent accuracy.",
+    stack: ["Python", "NLP", "Scikit-learn"]
   }
 ];
 
@@ -28,6 +39,9 @@ if (projectGrid) {
     const tags = project.stack
       .map((item) => `<span class="project-tag">${item}</span>`)
       .join("");
+    const links = (project.links || [])
+      .map((link) => `<a href="${link.href}" target="_blank" rel="noreferrer">${link.label}</a>`)
+      .join("");
 
     card.innerHTML = `
       <div class="project-media">
@@ -39,6 +53,7 @@ if (projectGrid) {
       <h3>${project.title}</h3>
       <p>${project.summary}</p>
       <div class="hero-actions">${tags}</div>
+      ${links ? `<div class="project-links">${links}</div>` : ""}
     `;
 
     projectGrid.appendChild(card);
