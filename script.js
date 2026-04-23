@@ -13,9 +13,9 @@ const extraProjects = [
   {
     title: "E-commerce Recommendation App",
     year: "Streamlit App",
-    image: "assets/recommendation-preview.svg",
+    image: "assets/recommender-recommendation-real.png",
     summary:
-      "Built a Streamlit application for e-commerce transaction analysis, baseline classification, and product recommendation using collaborative filtering and TF-IDF similarity.",
+      "Built a Streamlit application for e-commerce transaction analysis, baseline classification, and product recommendation using purchase history and TF-IDF similarity on the UCI Online Retail dataset.",
     stack: ["Python", "Streamlit", "Recommendation Systems"],
     links: [
       { label: "GitHub Repo", href: "https://github.com/AppuAkhil96/ecommerce-recommender-app" }
