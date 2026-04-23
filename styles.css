@@ -449,6 +449,20 @@ h3 {
   height: auto;
 }
 
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 2px 0 22px;
+}
+
+.project-gallery img {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 14px 32px rgba(75, 52, 32, 0.12);
+}
+
 .project-topline {
   display: flex;
   justify-content: space-between;
@@ -594,7 +608,8 @@ h3 {
   .hero-strip,
   .metric-grid,
   .capability-grid,
-  .project-grid {
+  .project-grid,
+  .project-gallery {
     grid-template-columns: 1fr;
   }
 }
