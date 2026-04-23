@@ -15,8 +15,11 @@ const extraProjects = [
     year: "Streamlit App",
     image: "assets/recommendation-preview.svg",
     summary:
-      "Designed a hybrid recommendation engine combining collaborative filtering with TF-IDF content-based logic in a Streamlit app for non-technical users.",
-    stack: ["Python", "Streamlit", "Recommendation Systems"]
+      "Built a Streamlit application for e-commerce transaction analysis, baseline classification, and product recommendation using collaborative filtering and TF-IDF similarity.",
+    stack: ["Python", "Streamlit", "Recommendation Systems"],
+    links: [
+      { label: "GitHub Repo", href: "https://github.com/AppuAkhil96/ecommerce-recommender-app" }
+    ]
   },
   {
     title: "Twitter Sentiment & Topic Analysis",
